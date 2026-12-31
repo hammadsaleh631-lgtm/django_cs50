@@ -1,0 +1,12 @@
+{% extends "firstapp/layout.html" %}
+
+{% block title %}Hello, {{ name }}!{% endblock %}
+
+{% block body %}
+    <section class="card">
+        <span class="badge">Greeting</span>
+        <h1>Hello, <span class="name">{{ name }}</span>!</h1>
+        <p>Welcome to your Django app. This page was rendered dynamically using a template variable.</p>
+        <a href="{% url 'index' %}" class="btn">Back Home</a>
+    </section>
+{% endblock %}

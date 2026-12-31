@@ -1,0 +1,44 @@
+{% extends "firstapp/layout.html" %}
+
+{% block title %}Home | MySite{% endblock %}
+
+{% block body %}
+    <div class="page">
+        <section class="hero">
+            <span class="badge">Django &middot; CS50</span>
+            <h1>Build &amp; learn Web Apps with Django</h1>
+            <p class="subtitle">A clean starter site built step by step with HTML ,CSS, and Django templates. </p>
+
+            <form class="greet-form" onsubmit="goToGreat(event)">
+                <input type="text" id="username" placeholder="Enter your name ..."required>
+                <button type="submit" class="btn">Greet</button>
+            </form>
+        </section>
+        <section class="features">
+            <article class="feature-card">
+                <h3>Templates</h3>
+                <p>Reusable page layout with Django templates inharitance</p>
+            </article>
+            <article class="feature-card">
+                <h3>Dynamic URLs</h3>
+                <p>Personalized pages powered by URL parameters.</p>
+            </article>
+            <article class="feature-card">
+                <h3>Static Files</h3>
+                <p>Clean styling served from Django's static directory.</p>
+            </article>
+        </section>
+    </div>
+
+    <script>
+        function goToGreat(event) {
+            event.preventDefault();
+            const name = document.getElementById('username').value.trim();
+            if (name){
+                window.location.href = "/testapp/" + encodeURIComponent(name);
+            }
+            
+        }
+    </script>
+{% endblock %}
+
