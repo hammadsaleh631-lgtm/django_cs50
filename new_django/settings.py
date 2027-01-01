@@ -31,6 +31,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'tasks',
     'testapp',
     'django.contrib.admin',
     'django.contrib.auth',
