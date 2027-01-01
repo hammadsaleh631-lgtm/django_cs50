@@ -1,0 +1,12 @@
+{% extends 'tasks/layout.html'%}
+
+{%block body%}
+<h1>Add Tasks Page<h1>
+        <ul>
+            <form>
+                <input type="text" placeholder="add new task">
+                <button type="submit">Add</button>
+            </form>
+        </ul>
+        <a href="{% url 'tasks:index' %}">Add task</a>
+        {%endblock%}
